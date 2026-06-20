@@ -1,0 +1,19 @@
+<ul>
+
+{% for disciplina in disciplinas %}
+
+<li>
+{{ disciplina }}
+</li>
+
+
+{% empty %}
+
+<p>
+Nenhuma disciplina ofertada neste semestre
+</p>
+
+
+{% endfor %}
+
+</ul>
